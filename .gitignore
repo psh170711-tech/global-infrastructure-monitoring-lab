@@ -1,0 +1,9 @@
+raw/
+.DS_Store
+__pycache__/
+*.pyc
+*.pcap
+.env
+*.pem
+*.key
+*.bak
